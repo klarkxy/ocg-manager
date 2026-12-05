@@ -41,6 +41,17 @@ Windows · macOS · Linux · Docker
 [手动配置客户端](docs/user/add-application.zh-CN.md) ·
 [用 Docker 运行](docs/user/docker.zh-CN.md)
 
+## 本地开发与测试
+
+需要 Rust（`rust-version = 1.88.0`）与 Node.js 22+ / `pnpm@10.29.2`：
+
+```bash
+pnpm install --frozen-lockfile
+pnpm test
+```
+
+桌面 Tauri 与前后端分离开发流程见 [docs/maintainer/development.zh-CN.md](docs/maintainer/development.zh-CN.md)。
+
 ## 一起把它变得更好用
 
 日常使用看[用户指南](docs/USER.zh-CN.md)，想看内部怎么工作，可以逛逛[架构图展厅](https://klarkxy.github.io/open-console-gateway/)。
@@ -58,9 +69,9 @@ QQ 交流群：**1104321231**。用着顺手的话，也请给看板娘投喂一
 
 </details>
 
-感谢每一位[贡献者](docs/CONTRIBUTORS.md)。[许可证](LICENSE)。
+感谢所有[贡献者](docs/CONTRIBUTORS.md)。[许可证](LICENSE)。
 
-## Star 历史
+## Star History
 
 <a href="https://www.star-history.com/?type=date&repos=klarkxy%2Fopen-console-gateway">
  <picture>
