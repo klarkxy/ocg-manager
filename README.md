@@ -48,6 +48,17 @@ Command Code GOAT. You can also add a compatible API service.
 [Manual client setup](docs/user/add-application.md) ·
 [Run with Docker](docs/user/docker.md)
 
+## Development
+
+Requires Rust (`rust-version = 1.88.0`) and Node.js 22+ with `pnpm@10.29.2`:
+
+```bash
+pnpm install --frozen-lockfile
+pnpm test
+```
+
+See [docs/maintainer/development.md](docs/maintainer/development.md) for desktop Tauri and split-dev workflows.
+
 ## Make it yours
 
 [User guide](docs/USER.md) for everyday use. [Architecture gallery](https://klarkxy.github.io/open-console-gateway/)
